@@ -101,7 +101,7 @@ spacing.
 
 ## Deployment
 
-Deployed to GitHub Pages at **https://ozone1805.github.io/IntervalTrainerV1/**, served from the
+Deployed to GitHub Pages at **https://orion-roven.github.io/IntervalTrainerV1/**, served from the
 `gh-pages` branch.
 
 ```bash
